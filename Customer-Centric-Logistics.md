@@ -1,0 +1,1 @@
+Understand different [customer-centric logistics](https://www.bringg.com/about-us/) which help you in making amazon a better and improvised place to work on. If you have any query about how you can set up a new workstation on a cloud technology platforms then ask our experts for any solution and make the most out of your business in every term. 
